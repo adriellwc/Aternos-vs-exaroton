@@ -12,9 +12,9 @@ Feature comparison between [Aternos](http://aternos.org/) and [exaroton](http://
 
 | # | Feature | Aternos | exaroton |
 |---|--------|---------|----------|
-| [1](#public-api) | Public API | Doesn't provide a public API | Provides a public API |
+| [1](#public-api) | Public API | Not provided | Provided |
 | [2](#custom-startup-arguments) | Custom startup arguments | Not possible | Supported |
-| [3](#performance) | Performance | Lower performance | Better performance |
+| [3](#performance) | Performance | Lower | Better |
 | [4](#server-loading--saving-speed) | Loading / saving speed | Slower | Faster |
 | [5](#ads) | Ads | Funded by ads; many ads on the website | Paid service; ad-free |
 | [6](#startup-queue) | Startup queue | May be lined up in a queue when starting the server | No queue |
@@ -43,7 +43,7 @@ Feature comparison between [Aternos](http://aternos.org/) and [exaroton](http://
 | [29](#247-online) | 24/7 always online | Not allowed | Possible but not recommended |
 | [30](#addons-for-mods--plugins) | Addons for mods / plugins | Only some allowed | Most / All allowed |
 | [31](#server-advertising) | Advertising | Aternos Discord only | Aternos and exaroton Discord |
-
+| [32](#backup-providers) | Backup providers | Google Drive only | Google Drive, OneDrive and Dropbox |
 
 
 
@@ -186,6 +186,10 @@ The maximum distance from players that living entities may be located in order t
    - Aternos server advertisements are only allowed in the [Aternos Discord](https://discord.gg/aternos)'s **servers** channel.
    - exaroton server advertisements are allowed in both the [Aternos Discord](https://discord.gg/aternos)'s **servers** channel and the [exaroton Discord](http://discord.gg/exaroton)'s **servers** channel.
 
+## Backup Providers
+   - Aternos: Google Drive only.
+   - exaroton: Google Drive, OneDrive and Dropbox with multi storage support. [Read more here](https://support.exaroton.com/hc/en-us/articles/360019857278).
+
 ---
 
 # What Makes exaroton Different
@@ -201,20 +205,20 @@ The maximum distance from players that living entities may be located in order t
 9. [Import your Aternos servers](https://support.exaroton.com/hc/en-us/articles/360019857978) to exaroton instantly with just a few clicks!
 10. Unlike many other hosting providers, exaroton offers **[unlimited free backups](https://support.exaroton.com/hc/en-us/articles/360019857278)**! Backups stay even after server deletion. Just enable automatic backups and you are worry-free!
 11. Tired of the default `exaroton.me` address? Use a **[custom domain name](https://support.exaroton.com/hc/en-us/articles/360019687257)**!
-12. exaroton is made by a company with **12+ years** of server hosting experience, continuously adding **new features**!
+12. exaroton is made by a company with **13+ years** of server hosting experience, continuously adding **new features**!
    
 ---
 
 # Current Downsides of exaroton
 
-1. Certain plugins/mods may not work, such as voting or backup plugins/mods, as well as web map plugins/mods (e.g., Dynmap, BlueMap).  
+1. Certain plugins/mods may not work, such as voting or backup plugins/mods, as well as web map plugins/mods (e.g., Dynmap, BlueMap). However, [Lodeway](https://www.curseforge.com/minecraft/bukkit-plugins/lodeway) is a compatible alternative for providing a web-based map.
 2. exaroton only provides **one port per server**, so it’s not possible to use both GeyserMC and a voice chat plugin/mod simultaneously.  
 3. Although planned, there are currently no servers in the Asia region.
 4. Renaming files on the website is unfortunately currently not possible due to the way exaroton's storage system is implemented. exaroton is planning to fix this in the future but it requires a major overhaul of some core systems.
 5. Only the latest server log file is stored.
 6. FTP is not supported on exaroton, but you can still upload various files.
 7. exaroton does not provide static IP addresses, due to the dynamic pricing model.
-8. The `/restart` command added by Spigot is not supported on exaroton. (Note that you should never use `/reload` or `/bukkit:reload` on Bukkit-based software like Spigot/Paper/Purpur. Use `/minecraft:reload` instead for reloading datapacks.) 
+8. The `/restart` command added by Spigot is not supported on exaroton. (Note that you should never use `/reload` or `/bukkit:reload` on Bukkit-based softwares like Spigot/Paper/Purpur. Use `/minecraft:reload` instead for reloading datapacks.) 
 
 ---
 
