@@ -203,7 +203,7 @@ The maximum distance from players that living entities may be located in order t
 7. exaroton provides an **easy-to-use user interface**, making server management simple and intuitive.
 8. Want to create a **Java-Bedrock crossplay** server? exaroton makes this effortless, eliminating the need for manual setup. See [the official guide](https://support.exaroton.com/hc/en-us/articles/360019857918).
 9. [Import your Aternos servers](https://support.exaroton.com/hc/en-us/articles/360019857978) to exaroton instantly with just a few clicks!
-10. Unlike many other hosting providers, exaroton offers **[unlimited free backups](https://support.exaroton.com/hc/en-us/articles/360019857278)**! Backups stay even after server deletion. Just enable automatic backups and you are worry-free!
+10. Unlike many other hosting providers, exaroton offers **[free unlimited backups](https://support.exaroton.com/hc/en-us/articles/360019857278)**! Backups stay even after server deletion. Just enable automatic backups and you are worry-free!
 11. Tired of the default `exaroton.me` address? Use a **[custom domain name](https://support.exaroton.com/hc/en-us/articles/360019687257)**!
 12. exaroton is made by a company with **13+ years** of server hosting experience, continuously adding **new features**!
    
