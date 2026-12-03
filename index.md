@@ -211,8 +211,8 @@ The maximum distance from players that living entities may be located in order t
 
 # Current Downsides of exaroton
 
-1. Certain plugins/mods may not work, such as voting or backup plugins/mods, as well as web map plugins/mods (e.g., Dynmap, BlueMap). However, [Lodeway](https://www.curseforge.com/minecraft/bukkit-plugins/lodeway) is a compatible alternative for providing a web-based map.
-2. exaroton only provides **one port per server**, so it’s not possible to use both GeyserMC and a voice chat plugin/mod simultaneously.  
+1. Certain plugins/mods may not work, such as voting or backup plugins/mods.
+2. Each server on exaroton only gets one open UDP port.
 3. Although planned, there are currently no servers in the Asia region.
 4. Renaming files on the website is unfortunately currently not possible due to the way exaroton's storage system is implemented. exaroton is planning to fix this in the future but it requires a major overhaul of some core systems.
 5. Only the latest server log file is stored.
